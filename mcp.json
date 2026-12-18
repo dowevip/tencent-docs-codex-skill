@@ -1,0 +1,70 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "tencent-docs": {
+      "type": "streamable-http",
+      "url": "https://docs.qq.com/openapi/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "api_key",
+            "headerScheme": "custom_header",
+            "headerName": "Authorization"
+          }
+        }
+      }
+    },
+    "slide-mcp": {
+      "type": "streamable-http",
+      "url": "https://docs.qq.com/api/v6/slide/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "api_key",
+            "headerScheme": "custom_header",
+            "headerName": "Authorization"
+          }
+        }
+      }
+    },
+    "doc-mcp": {
+      "type": "streamable-http",
+      "url": "https://docs.qq.com/api/v6/doc/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "api_key",
+            "headerScheme": "custom_header",
+            "headerName": "Authorization"
+          }
+        }
+      }
+    },
+    "sheet-mcp": {
+      "type": "streamable-http",
+      "url": "https://docs.qq.com/api/v6/sheet/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "api_key",
+            "headerScheme": "custom_header",
+            "headerName": "Authorization"
+          }
+        }
+      }
+    },
+    "form-mcp": {
+      "type": "streamable-http",
+      "url": "https://docs.qq.com/api/v6/form/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "api_key",
+            "headerScheme": "custom_header",
+            "headerName": "Authorization"
+          }
+        }
+      }
+    }
+  }
+}

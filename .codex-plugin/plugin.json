@@ -1,0 +1,20 @@
+{
+  "interface": {
+    "displayName": "\u817e\u8baf\u6587\u6863\uff08\u517c\u5bb9\u7248\uff09",
+    "shortDescription": "Unofficial OpenAI/Codex adaptation of Tencent Docs v1.0.42 workflows and its five MCP connections; requires user authorization.",
+    "longDescription": "Unofficial OpenAI/Codex adaptation of Tencent Docs v1.0.42 workflows and its five MCP connections; requires user authorization.",
+    "developerName": "Workspace upload",
+    "category": "Other",
+    "capabilities": [],
+    "defaultPrompt": null
+  },
+  "name": "tencent-docs-compatible",
+  "version": "1.0.0",
+  "description": "Unofficial OpenAI/Codex adaptation of Tencent Docs v1.0.42 workflows and its five MCP connections; requires user authorization.",
+  "author": {
+    "name": "Workspace upload"
+  },
+  "keywords": [],
+  "skills": "./skills",
+  "mcpServers": "./.mcp.json"
+}
