@@ -1,4 +1,4 @@
-# 腾讯文档 Codex Skill（兼容版）
+# 腾讯文档 Codex Skill
 
 基于腾讯文档团队 SkillHub v1.0.42 工作流的非官方 OpenAI / Codex 兼容适配，支持腾讯文档的五个 MCP 服务。
 
